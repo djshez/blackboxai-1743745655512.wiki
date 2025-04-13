@@ -1,0 +1,2 @@
+Welcome to the blackboxai-1743745655512 wiki!
+This was created be one of the most famous computer tech and slot machine geniuses in the state of Texas Marty S. Montgomery also known as djshez email: djshez@gmail.com 
